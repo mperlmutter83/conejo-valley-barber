@@ -27,12 +27,15 @@ export default function BookingEmbed() {
     return () => window.removeEventListener("message", handleMessage);
   }, []);
 
+  // Since 2026-10-05 this site's bookings go to Danny Sinohui / Thousand Oaks
+  // Barbers (Yes Crew no longer works with Eli), so the widget is Danny's
+  // CRM booking page, not the old Conejo Valley Barber one.
   return (
     <iframe
       ref={iframeRef}
       id="cvb-booking"
-      src="https://yescrew-dashboard.vercel.app/book/fa5963c6-78f4-4e58-8b91-ed2235231905"
-      title="Book an appointment with Conejo Valley Barber"
+      src="https://yescrew-dashboard.vercel.app/book/aa670a66-b33f-4add-a785-8dbe52296049"
+      title="Book an appointment with Thousand Oaks Barbers"
       loading="lazy"
       referrerPolicy="strict-origin-when-cross-origin"
       style={{
