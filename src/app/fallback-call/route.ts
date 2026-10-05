@@ -1,7 +1,10 @@
+// Unanswered calls on the (805) 719-7522 line reach Danny's receptionist (same
+// number thousandoaksbarbers.com uses) since 2026-10-05; Eli's assistant on
+// +1 947-208-3344 was retired with him.
 const TWIML = `<?xml version="1.0" encoding="UTF-8"?>
 <Response>
   <Dial record="record-from-answer-dual" timeout="15" action="/fallback-call">
-    <Number>+19472083344</Number>
+    <Number>+19472083261</Number>
   </Dial>
 </Response>`;
 

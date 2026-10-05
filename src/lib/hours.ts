@@ -9,7 +9,9 @@
 
 const HOURS_API = "https://yescrew-dashboard.vercel.app/api/hours";
 
-export const SITE_DOMAIN = "conejovalleybarber.com";
+// Since 2026-10-05 this site books into Danny Sinohui's calendar (Thousand Oaks
+// Barbers), so the hours shown are his, read from his CRM availability.
+export const SITE_DOMAIN = "thousandoaksbarbers.com";
 
 export interface HoursWindow {
   day: number; // 0=Sunday ... 6=Saturday
@@ -28,10 +30,12 @@ export const DAY_NAMES = [
 ] as const;
 
 const FALLBACK_HOURS: HoursWindow[] = [
+  { day: 1, opens: "10:30", closes: "18:00" },
   { day: 2, opens: "10:30", closes: "18:00" },
   { day: 3, opens: "10:30", closes: "18:00" },
   { day: 4, opens: "10:30", closes: "18:00" },
   { day: 5, opens: "10:30", closes: "18:00" },
+  { day: 6, opens: "10:30", closes: "16:30" },
 ];
 
 export async function getHours(siteDomain: string = SITE_DOMAIN): Promise<HoursWindow[]> {
