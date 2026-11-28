@@ -87,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               "email": "info@conejovalleybarber.com",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "60 Houston Dr",
+                "streetAddress": "658 Thousand Oaks Blvd",
                 "addressLocality": "Thousand Oaks",
                 "addressRegion": "CA",
                 "postalCode": "91360",

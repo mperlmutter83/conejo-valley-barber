@@ -2060,7 +2060,7 @@ Don't push them into the adult chair before they're ready. A bad first adult cut
 
 ## Book a kid's first adult cut
 
-📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm. Tell us it's your kid's first adult cut — we'll meet them where they are.`
+📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm. Tell us it's your kid's first adult cut — we'll meet them where they are.`
   },
   {
     slug: "hot-towel-vs-express-shave",
@@ -2141,7 +2141,7 @@ At Conejo Valley Barber, we offer both — and we can usually combine them with 
 
 ## Book a shave
 
-📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
+📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
   },
   {
     slug: "fade-vs-taper-difference",
@@ -2231,7 +2231,7 @@ If you're unsure, ask your barber to talk you through it. They can show you the 
 
 ## Book your fade or taper
 
-📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
+📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
   },
   {
     slug: "low-maintenance-mens-haircuts-at-4-weeks",
@@ -2296,7 +2296,7 @@ If you skip product entirely, ask your barber for a "wash-and-wear" cut. They'll
 
 ## Book a low-maintenance cut
 
-📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
+📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
   },
   {
     slug: "how-to-communicate-with-your-barber",
@@ -2358,7 +2358,7 @@ At Conejo Valley Barber, we keep notes on every regular client — preferred len
 
 ## Ready for your next cut?
 
-📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
+📞 **Call (805) 719-7522** or [book online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
   },
   {
     slug: 'best-straight-razor-shave-thousand-oaks',
@@ -2413,7 +2413,7 @@ At Conejo Valley Barber, our straight razor shave is a 30-minute service that in
 
 ## Book your shave
 
-📞 **Call (805) 719-7522** or [book an appointment online](https://www.conejovalleybarber.com/contact). We're at **60 Houston Dr., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
+📞 **Call (805) 719-7522** or [book an appointment online](https://www.conejovalleybarber.com/contact). We're at **658 Thousand Oaks Blvd., Thousand Oaks, CA 91360**, open Mon–Fri 10am–7pm and Sat 10am–5pm.`
   },
   {
     slug: 'how-often-should-men-get-a-haircut-barbers-expert-advice',

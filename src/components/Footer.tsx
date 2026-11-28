@@ -22,7 +22,7 @@ export default function Footer() {
                   info@conejovalleybarber.com
                 </a>
               </p>
-              <p>60 Houston Dr.<br />Thousand Oaks, CA 91360</p>
+              <p>658 Thousand Oaks Blvd.<br />Thousand Oaks, CA 91360</p>
             </div>
           </div>
 

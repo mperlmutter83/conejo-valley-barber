@@ -35,7 +35,7 @@ export default function BookPage() {
 
           <div className="mt-8 text-center">
             <h3 className="text-xl font-semibold text-white mb-4">Visit Us</h3>
-            <p className="text-gray-400 text-lg">60 Houston Dr.</p>
+            <p className="text-gray-400 text-lg">658 Thousand Oaks Blvd.</p>
             <p className="text-gray-400 text-lg mb-6">Thousand Oaks, CA 91360</p>
             
             <h3 className="text-xl font-semibold text-white mb-4">Hours</h3>

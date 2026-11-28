@@ -1,6 +1,12 @@
 import Link from 'next/link';
 import HoursLines from '@/components/HoursLines';
 
+export const metadata = {
+  alternates: {
+    canonical: "https://www.conejovalleybarber.com",
+  },
+};
+
 export default function Home() {
   const services = [
     { title: 'Haircut', description: "A men's haircut can vary greatly, with a range of different styles to choose from." },
@@ -62,7 +68,7 @@ export default function Home() {
             </div>
             <div className="bg-zinc-900 rounded-2xl p-8">
               <h3 className="text-amber-500 font-semibold mb-4">Shop Location</h3>
-              <p className="text-white text-xl mb-2">60 Houston Dr.</p>
+              <p className="text-white text-xl mb-2">658 Thousand Oaks Blvd.</p>
               <p className="text-gray-400 mb-6">Thousand Oaks, CA 91360</p>
               <h3 className="text-amber-500 font-semibold mb-4">Hours</h3>
               <HoursLines className="text-gray-400" />

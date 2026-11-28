@@ -4,7 +4,7 @@ import HoursLines from '@/components/HoursLines';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Conejo Valley Barber. Call (805) 719-7522 or visit us at 60 Houston Dr, Thousand Oaks, CA 91360.',
+  description: 'Contact Conejo Valley Barber. Call (805) 719-7522 or visit us at 658 Thousand Oaks Blvd, Thousand Oaks, CA 91360.',
 };
 
 export default function ContactPage() {
@@ -24,7 +24,7 @@ export default function ContactPage() {
               <div className="space-y-8">
                 <div className="bg-zinc-900 rounded-xl p-8">
                   <h3 className="text-amber-500 font-semibold mb-4">Visit</h3>
-                  <p className="text-white text-xl">60 Houston Dr.</p>
+                  <p className="text-white text-xl">658 Thousand Oaks Blvd.</p>
                   <p className="text-gray-400">Thousand Oaks, CA 91360</p>
                 </div>
 
